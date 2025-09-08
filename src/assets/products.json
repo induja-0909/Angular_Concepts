@@ -1,0 +1,5 @@
+[
+  { "name": "Red Dress", "price": 1200, "image": "assets/image/red dress.png" },
+  { "name": "Blue Dress", "price": 1500, "image": "assets/image/blue.png" },
+  { "name": "Green Dress", "price": 1000, "image": "assets/image/green.png" }
+]

@@ -1,0 +1,21 @@
+<div class="collections-container">
+  <h2>Our Dress Collection</h2>
+
+  <input
+    type="text"
+    placeholder="Search for a dress..."
+    [(ngModel)]="searchText"
+    class="search-bar"
+  />
+
+  <div class="products">
+    <div
+      class="product-card"
+      *ngFor="let product of products | filter:searchText"
+    >
+      <img [src]="product.image" alt="{{ product.name }}">
+      <h3>{{ product.name }}</h3>
+      <p>Price: {{ product.price | currency:'INR' }}</p>
+    </div>
+  </div>
+</div>
